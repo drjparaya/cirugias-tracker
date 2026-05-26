@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+.DS_Store
+venv/
+*.log
+*.csv
+*.xlsx
+*.json
+gestioncama_2025_chunks/
